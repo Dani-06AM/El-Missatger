@@ -1,0 +1,12 @@
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\bin\Debug\ElMissatger.exe.config
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\bin\Debug\ElMissatger.exe
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\bin\Debug\ElMissatger.pdb
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.csproj.AssemblyReference.cache
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.Form1.resources
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.Form2.resources
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.Properties.Resources.resources
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.csproj.GenerateResource.cache
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.csproj.CoreCompileInputs.cache
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.exe
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.pdb
+D:\DISCO D\DAM\C#\ElMissatger\ElMissatger\obj\Debug\ElMissatger.exe.config
